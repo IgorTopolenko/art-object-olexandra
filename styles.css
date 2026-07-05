@@ -88,6 +88,7 @@ body {
   font-size: 0.9rem;
   letter-spacing: 1px;
   transition: 0.3s;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .nav a.active {
