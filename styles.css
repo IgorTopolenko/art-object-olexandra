@@ -95,7 +95,9 @@ body {
   color: #cb2957;
 }
 
-
+.nav a:hover {
+  color: #cb2957;
+}
 
 .hero {
   height: 100vh;
@@ -285,6 +287,12 @@ body {
   );
 }
 
+@media (hover: hover) {
+  .nav a:hover {
+    color: #cb2957;
+  }
+}
+
 @media (max-width: 1024px) {
   .container {
     padding: 0 40px;
@@ -309,6 +317,8 @@ body {
     justify-content: center;
     gap: 15px;
   }
+
+
 
   .hero h1 {
     font-size: 2.2rem;
